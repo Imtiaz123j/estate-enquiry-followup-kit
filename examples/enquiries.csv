@@ -1,0 +1,3 @@
+name,email,phone,property_ref,message,received_at
+Sample Buyer,sample@example.com,+44 7000 000000,REF-101,Can I book a viewing today?,2026-12-25T09:30:00+00:00
+Sample Tenant,tenant@example.com,,REF-202,Is this available to rent?,2026-12-24T09:30:00+00:00
